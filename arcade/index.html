@@ -116,6 +116,7 @@
         <div class="ng-library-grid">
           <a class="ng-library-tile arcade-standalone-link" href="../secure-quiz-beta.html?v=foxey-memes-20-20261112a" target="_blank" rel="noopener noreferrer">
             <span class="ng-library-art" aria-hidden="true">🧠</span><span class="ng-library-copy"><strong>Quizoria</strong><small>5 hratelných světů · Hrát</small></span><span class="ng-library-status">HRATELNÉ</span></a>
+          <button type="button" class="ng-library-tile" data-page="games"><span class="ng-library-art" aria-hidden="true">🚗</span><span class="ng-library-copy"><strong>RoadsYetUnknown</strong><small>Godot · Windows / Android</small></span><span class="ng-library-status" id="ryuHomeStatus">VÝVOJ</span></button>
           <article class="ng-library-tile ng-upcoming"><span class="ng-library-art" aria-hidden="true">🎨</span><span class="ng-library-copy"><strong>Draw &amp; Guess</strong><small>Kreslení a hádání</small></span><span class="ng-library-status">BRZY</span></article>
           <article class="ng-library-tile ng-upcoming"><span class="ng-library-art" aria-hidden="true">⛳</span><span class="ng-library-copy"><strong>Mini Golf</strong><small>Krátké zápasy</small></span><span class="ng-library-status">BRZY</span></article>
         </div>
@@ -210,6 +211,16 @@
             <a class="small" href="../preview-auth-test.html" target="_blank" rel="noopener noreferrer">🕹️ Původní Guess the Game a staré výzvy ↗</a>
             <a class="small" href="../preview-3.6.html" target="_blank" rel="noopener noreferrer">Archivní stabilní verze ↗</a>
           </div></article>
+      </div>
+      <div class="arcade-library-heading"><h2>🖥️ Nativní hry</h2><p class="small">Hry spouštěné nativním launcherem; zatím bez společného herního postupu.</p></div>
+      <div class="gamegrid">
+        <article class="gamecard"><div class="gameart">🚗</div><div class="gamecontent">
+          <span class="tag" id="ryuLibraryStatus">Vývojový prototyp</span><h2>RoadsYetUnknown</h2>
+          <p>Otevřený svět v Godotu. Na Androidu je hra vestavěná přímo v aplikaci FOXEY Arcade.</p>
+          <button type="button" class="primary full" id="ryuPlay" disabled>▶ Spustit RoadsYetUnknown</button>
+          <a class="primary full hidden" id="ryuAndroidPlay" href="intent://play/roads-yet-unknown#Intent;scheme=foxeyarcade-unified-dev;package=cz.foxey.arcade.unified.dev;end" hidden>▶ Hrát v Android Arcade</a>
+          <p class="note" id="ryuLaunchStatus" role="status" aria-live="polite">Vyžaduje místní Windows launcher a ověřené EXE. Na Androidu použij sjednocenou aplikaci FOXEY Arcade.</p>
+        </div></article>
       </div>
       <div class="arcade-library-heading arcade-upcoming-heading"><h2>🚀 Připravujeme další hry</h2><p class="small">Následující tituly zatím nejsou hratelné.</p></div>
       <div class="gamegrid arcade-upcoming-grid">
@@ -875,5 +886,6 @@
 </div>
 <script src="./visual-effects.js?v=foxey-visual-27-20261109a"></script>
 <script src="./app.js?v=foxey-memes-20-20261112a"></script>
+<script src="./native-launcher.js?v=3"></script>
 </body>
 </html>
